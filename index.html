@@ -43,7 +43,7 @@ header h1{font-size:36px;font-weight:800;letter-spacing:-.01em}
 .seg button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 </style>
 <header class="wrap">
-  <div class="row"><h1 id="ttl">Muscu</h1><span id="sync"><i></i><span>Connexion…</span></span></div>
+  <div class="row"><div class="brand"><i class="pl" aria-label="Plus+"><svg viewBox="0 0 24 24"><path d="M7.8 5v5.6M5 7.8h5.6" stroke-width="1.9"/><path d="M14.4 9.6v9.6M9.6 14.4h9.6" stroke-width="2.5"/></svg></i><h1 id="ttl">Muscu</h1></div><span id="sync"><i></i><span>Connexion…</span></span></div>
   <div class="seg" id="sub"></div>
 </header>
 
@@ -278,6 +278,14 @@ input::placeholder{color:rgba(255,255,255,.55)}
 .rmset{color:rgba(255,255,255,.75)}
 #toast{background:rgba(255,255,255,.9);color:#26343a;text-shadow:none}
 #sync.on i{background:#fff}
+.brand{display:flex;align-items:center;gap:12px}
+.pl{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;flex:none;background:radial-gradient(circle at 50% 35%,rgba(255,255,255,.62),rgba(255,255,255,.24) 60%,rgba(255,255,255,.12));border:1px solid rgba(255,255,255,.6);box-shadow:0 0 0 5px rgba(255,255,255,.07),0 0 26px rgba(255,255,255,.38),inset 0 1px 4px rgba(255,255,255,.6);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.pl svg{width:26px;height:26px;fill:none;stroke:#fff;stroke-linecap:round;filter:drop-shadow(0 1px 2px rgba(20,35,40,.3))}
+html,body{overscroll-behavior:none}
+html{min-height:100%;background:#1c2a2d}
+body{min-height:100dvh}
+body::before{inset:0;height:100lvh}
+.wrap{padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right))}
 @media(min-width:700px){nav{left:50%;right:auto;width:min(620px,calc(100% - 24px));transform:translateX(-50%)}}
 label.btn{display:block}
 header{padding-top:calc(18px + env(safe-area-inset-top))}
